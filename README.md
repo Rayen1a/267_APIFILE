@@ -6,3 +6,5 @@ Post
 <img width="1920" height="1020" alt="Screenshot 2026-12-01 150242" src="https://github.com/user-attachments/assets/4cbe3316-82c9-4443-8f7b-149e70842e48" />
 Get
 <img width="1920" height="1020" alt="Screenshot 2026-12-01 150316" src="https://github.com/user-attachments/assets/d4f59321-c13a-468d-9691-6dc002553357" />
+Put
+<img width="1920" height="1020" alt="Screenshot 2026-12-01 151601" src="https://github.com/user-attachments/assets/d32eb874-0e29-463a-9a8d-d22442b1f5a3" />
